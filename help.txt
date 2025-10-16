@@ -1,0 +1,33 @@
+
+
+првила установки бибоиртек на Ubuntu:
+       - sudo apt update
+       -sudo apt install .......
+
+проверка версии Python:
+       -python3 --version
+
+установка Python:
+       -sudo apt install python3
+
+
+установка доп бибоиртек для venv:
+       -sudo apt install python3-venv
+
+создание venv:
+       -pyhon3 -m venv venv
+
+активация venv:
+       -for mac/linux - source venv/bin/activate
+       -for windows -venv\Scripts\activate
+
+деактивацияЖ
+       -deactivate
+
+установка flet на пкЖ
+       - for linux/windows - pip install flet[all]
+       - formacos - pip installflet 
+
+
+установкадоп бибоиотекЖ
+       - sudo apt install libmpv1
